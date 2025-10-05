@@ -1,0 +1,5 @@
+{
+  "name": "AI Marketing Poster Generator",
+  "description": "An AI-powered application to generate professional marketing posters with a wide range of customization options, including style presets, text handling, aspect ratios, and brand colors. Upload a product image and let the AI create stunning visuals.",
+  "requestFramePermissions": []
+}
